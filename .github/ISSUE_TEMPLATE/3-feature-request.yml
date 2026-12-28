@@ -1,0 +1,16 @@
+name: Feature request
+description: An idea, a wish, or what you'd like to be different
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Something new, or something in the game that should work differently.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What happened in your round that made you think of it, or what would it make better?

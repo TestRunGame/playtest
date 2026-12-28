@@ -1,5 +1,5 @@
-name: Something went wrong
-description: A bug in the game
+name: Bug report
+description: Something in the game went wrong
 labels: ["bug"]
 body:
   - type: markdown

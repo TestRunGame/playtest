@@ -1,5 +1,5 @@
-name: The game crashed
-description: It closed by itself or stopped answering
+name: Crash report
+description: The game closed by itself or stopped answering
 labels: ["crash"]
 body:
   - type: markdown
