@@ -1,6 +1,6 @@
 # Test Run: test builds
 
-Early builds of [Test Run](https://github.com/TestRunGame), for anybody who wants to try it and tell us what goes wrong. **They aren't finished:** a lot will still change, and the Dev Tools are in them (`F8`).
+Early builds of [Test Run](https://github.com/TestRunGame), for anybody who wants to try it and tell us what goes wrong. **They aren't finished,** and a lot will still change.
 
 **[Get the newest build](https://github.com/TestRunGame/releases/releases/latest)**
 

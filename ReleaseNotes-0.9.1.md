@@ -36,9 +36,6 @@ game's folder in `AppData\LocalLow\Bunco\Test Run`, on Linux in `~/.config/unity
 **Only one or two of you?** In the `Tab` panel, set the Anomalies to **None**. The host then clicks **Start game** there: `R` alone
 starts nothing with fewer than three. Once all are ready, the line at the top says so too.
 
-**The Dev Tools are in this build.** `F8` opens them for everybody, and the host can change the whole round with them. For a fair
-game, leave them shut.
-
 ## Rounds without Anomalies
 
 - The host sets the Anomalies to **None**. From 1 player on, and with up to 16.
@@ -173,5 +170,5 @@ Both are one block of letters that fits into one post. It says which version and
 start, and what you did in the last five minutes, also at tasks. There are no names, Steam IDs or folders in it. You can't read it
 yourself, because it is locked. Only we can open it.
 
-The Main Menu also has **Open logs**. Those files do have names and Steam IDs in them, so send them only if we ask for them, and
-never where others can read them.
+The game's own log files do have names and Steam IDs in them, so send them only if we ask for them, and never where others can
+read them.
