@@ -2,7 +2,7 @@
 
 Early builds of [Test Run](https://github.com/TestRunGame), for anybody who wants to try it and tell us what goes wrong. **They aren't finished,** and a lot will still change.
 
-**[Get the newest build](https://github.com/TestRunGame/releases/releases/latest)**
+**[Get the newest build](https://github.com/TestRunGame/playtest/releases/latest)**
 
 1. Download the zip for your system, and unzip it into a **new** folder.
 2. Start Steam and sign in. Then start `TestRun.exe` (Linux: `TestRun.x86_64`). Steam shows the game as Spacewar for now.
@@ -13,9 +13,11 @@ Everybody in a lobby needs the same version. What is new and what goes wrong is 
 
 ## Found a bug, or have an idea?
 
-**[Tell us here](https://github.com/TestRunGame/releases/issues/new/choose)**. You need a free GitHub account. In the game, click **Copy diagnostics** in the menu, or **Copy crash report** after a crash, and paste the text into the form. It has no names in it, and only we can open it.
+**[Tell us here](https://github.com/TestRunGame/playtest/issues/new/choose)**. You need a free GitHub account. In the game, click **Copy diagnostics** in the menu, or **Copy crash report** after a crash, and paste the text into the form. It has no names in it, and only we can open it.
 
 Everybody can read what you write there. Please don't post the game's log files, because they have names and Steam IDs in them.
+
+**Only want to talk, ask something, or find people to play with?** That's what the [discussions](https://github.com/TestRunGame/playtest/discussions) are for.
 
 ## Before you play
 
