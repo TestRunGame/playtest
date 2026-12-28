@@ -162,12 +162,12 @@ All numbers of the weapons, the steam and the rounds without Anomalies are first
 
 1. During a round, open the menu with `Escape` and click **Mark a bug** as soon as you see it. That remembers the moment.
 2. Click **Copy diagnostics,** there or in the Main Menu. Do it before you close the game.
-3. Paste the text into a message to us, with what you did and what happened.
+3. Paste the text into a [new issue](https://github.com/TestRunGame/releases/issues/new/choose), with what you did and what happened.
 
 **A crash:**
 
 1. Start the game again. The Main Menu says "The game crashed last time."
-2. Click **Copy crash report,** and paste the text into a message to us, with what you were doing.
+2. Click **Copy crash report,** and paste the text into a [new issue](https://github.com/TestRunGame/releases/issues/new/choose), with what you were doing.
 
 Both are one block of letters that fits into one post. It says which version and what kind of PC you have, the errors since the
 start, and what you did in the last five minutes, also at tasks. There are no names, Steam IDs or folders in it. You can't read it

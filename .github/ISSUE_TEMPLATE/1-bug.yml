@@ -1,0 +1,40 @@
+name: Something went wrong
+description: A bug in the game
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Everybody can read this. Please don't post the game's log files, because they have names and Steam IDs in them."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: What did you do just before?
+      description: Which room, which task, how many players, and were you the host?
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: At the bottom right of the Main Menu.
+      placeholder: "0.9.1, Build 5118"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: What do you play on?
+      options: ["Windows", "Linux", "Steam Deck"]
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Diagnostics
+      description: Click **Copy diagnostics** in the menu, before you close the game, and paste it here. It has no names in it, and only we can open it.
+      render: text
