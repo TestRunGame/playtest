@@ -97,7 +97,8 @@ nobody hears you, look whether the microphone is switched on in the Deck's own s
 - If the game runs badly, choose a lower quality first, down to **Potato**: Settings, Video, Quality.
 - The screen flashes with the alarm, when you are hit, and in the explosion. It should never flash more than three times a
   second, but nobody has measured that on a screen yet. If flashing lights can harm you, turn on reduced flashing before you
-  play, take care, and tell us if something flashes faster.
+  play, take care, and tell us if something flashes faster. In 0.10, reduced flashing doesn't cover the ship's takeoff
+  at the end of a round, which has two bright flares. This is fixed in 0.11.
 
 All numbers of the weapons, the steam and the rounds without Anomalies are first guesses. Tell us what was fun and what wasn't.
 
