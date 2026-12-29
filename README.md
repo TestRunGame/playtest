@@ -6,10 +6,10 @@ Early builds of [Test Run](https://github.com/TestRunGame), for anybody who want
 
 1. Download the zip for your system, and unzip it into a **new** folder.
 2. Start Steam and sign in. Then start `TestRun.exe` (Linux: `TestRun.x86_64`). Steam shows the game as Spacewar for now.
-3. One of you clicks **Host Lobby**, presses `Tab` and invites the others. If the invite does nothing, send them the lobby's ID with **Copy ID**, and they click **Join Lobby**.
+3. One of you clicks **Host Lobby**, presses `Tab` and reads out the code there, or invites the others. They click **Join Lobby** and type the code.
 4. Press `R` when you are ready.
 
-Everybody in a lobby needs the same version. What is new and what goes wrong is in the [release notes](ReleaseNotes-0.9.1.md).
+Everybody in a lobby needs the same version. What is new and what goes wrong is in the [release notes](ReleaseNotes-0.10.0.md).
 
 ## Found a bug, or have an idea?
 

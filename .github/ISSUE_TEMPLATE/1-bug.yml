@@ -22,7 +22,7 @@ body:
     attributes:
       label: Version
       description: At the bottom right of the Main Menu.
-      placeholder: "0.9.1, Build 5118"
+      placeholder: "0.10.0, Build 5392"
     validations:
       required: true
   - type: dropdown
