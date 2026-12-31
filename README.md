@@ -9,7 +9,7 @@ Early builds of [Test Run](https://github.com/TestRunGame), for anybody who want
 3. One of you clicks **Host Lobby**. The others click **Join Lobby** and pick the lobby from the list, or type the code that the host sees after pressing `Tab`.
 4. Press `R` when you are ready.
 
-Everybody in a lobby needs the same version. What is new and what goes wrong is in the [release notes](ReleaseNotes-0.12.0.md).
+Everybody in a lobby needs the same version. What is new and what goes wrong is in the [release notes](ReleaseNotes/ReleaseNotes-0.12.0.md).
 
 ## Found a bug, or have an idea?
 
